@@ -1,0 +1,12 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+desktop.ini
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+*.log
+*.tmp
+*.temp
+*.swp
+.DS_Store?
